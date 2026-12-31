@@ -1,0 +1,8 @@
+{
+  "profile_name": "gfx90a-ci-gate",
+  "max_threads_per_block": 512,
+  "max_shared_mem_bytes": 49152,
+  "max_estimated_registers": 128,
+  "bank_count": 32,
+  "bank_width_bytes": 4
+}

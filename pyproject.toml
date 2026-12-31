@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "kernelbudget"
+version = "0.1.0"
+description = "Static GPU compute-kernel budget linter, shared-memory bank-conflict estimator, and CI regression gate."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
